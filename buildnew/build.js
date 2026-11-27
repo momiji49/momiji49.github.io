@@ -141,7 +141,7 @@ const eqlist = [
     { name: 'レイピア', type: 'sword', size: 'medium', effect: ['atk_d,+1'], att: [false, true, false, false, true, false], addeffect: { 2: ["atk,-1"] } },
     { name: 'ブロードソード', type: 'sword', size: 'medium', effect: ['atk_d,+1', 'def,+1'], att: [false, true, true, true, true, false], addeffect: { 2: ["atk,-1"] } },
     { name: 'クレイモア', type: 'sword', size: 'large', effect: ['atk_d,+2'], att: [true, true, true, false, true, false], addeffect: { 1: ["atk,+2"], 2: ["atk,-2"] } },
-    { name: 'ツヴァイハンダー', type: 'sword', size: 'large', effect: ['atk_d,+2', 'hit,-1,def,+1'], att: [false, false, false, false, false, false], addeffect: {} },
+    { name: 'ツヴァイハンダー', type: 'sword', size: 'large', effect: ['atk_d,+2', 'hit,-1','def,+1'], att: [false, false, false, false, false, false], addeffect: {} },
     { name: 'ダガー', type: 'dagger', size: 'small', effect: ['atk_d,+1'], att: [true, true, true, false, true, true], addeffect: { 1: ["atk,+1"], 2: ["atk,-1"] } },
     { name: 'マインゴーシュ', type: 'dagger', size: 'small', effect: ['atk_d,+1', 'flee,+1'], att: [false, true, false, false, true, false], addeffect: { 2: ["atk,-1"] } },
     { name: 'スティレット', type: 'dagger', size: 'small', effect: ['atk_d,+1'], att: [false, true, false, false, true, false], addeffect: { 2: ["atk,-1"] } },
