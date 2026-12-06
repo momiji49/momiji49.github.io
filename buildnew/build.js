@@ -81,7 +81,7 @@ const skillset_Druid = {
     '0': { name: 'プレイ', maxlv: 2 },
     '1': { name: 'プラーナ', maxlv: 1 },
     'pass': [{ name: 'リコレクト', maxlv: 1 }],
-    'act': [{ name: 'リーフエッジ', maxlv: 4 }, { name: 'バインドゾーン', maxlv: 4 }, { name: 'メディテーション', maxlv: 4 }, { name: 'ポーレン', maxlv: 4 }, { name: 'プレフィル', maxlv: 4 }, { name: 'アースシェイク', maxlv: 4 }],
+    'act': [{ name: 'リーフエッジ', maxlv: 4 }, { name: 'バインドソーン', maxlv: 4 }, { name: 'メディテーション', maxlv: 4 }, { name: 'ポーレン', maxlv: 4 }, { name: 'プレフィル', maxlv: 4 }, { name: 'アースシェイク', maxlv: 4 }],
     'react': [{ name: 'ミラージュ', maxlv: 4 }]
 }
 const skillset_Bard = {
@@ -573,13 +573,13 @@ function StatusCalc() {
             case cl == 3 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'bow':
                 if (skl[x + 2] == 1) { effectlist.push('hit,+1') } else if (skl[x + 2] == 2) { effectlist.push('hit,+2') } else { effectlist.push('hit,+3') }
                 break;
-            case cl == 3 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'rod':
+            case cl == 4 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'rod':
                 if (skl[x + 2] == 1) { effectlist.push('hit,+1') } else if (skl[x + 2] == 2) { effectlist.push('hit,+2') } else { effectlist.push('hit,+3') }
                 break;
-            case cl == 4 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'mace':
+            case cl == 5 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'mace':
                 if (skl[x + 2] == 1) { effectlist.push('hit,+1') } else if (skl[x + 2] == 2) { effectlist.push('hit,+2') } else { effectlist.push('hit,+3') }
                 break;
-            case cl == 4 && sk[x] == 2:
+            case cl == 5 && sk[x] == 2:
                 if (skl[x + 2] == 1) { effectlist.push('resist,+1') } else if (skl[x + 2] == 2) { effectlist.push('resist,+2') } else { effectlist.push('resist,+3') }
                 break;
             case cl == 8 && sk[x] == 1 && eqlist[eq.weapon[0]].type == 'spear':
